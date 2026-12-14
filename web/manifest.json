@@ -1,0 +1,35 @@
+{
+    "name": "bee_assistant",
+    "short_name": "bee_assistant",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#18101B",
+    "theme_color": "#FF4F93",
+    "description": "Bee - LifeMate Companion personal assistant app",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
